@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MovieFlix | Recomendador de Filmes</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🎬 MovieFlix</h1>
+    <p>Descubra filmes incríveis com filtros inteligentes</p>
+  </header>
+
+  <section class="filters">
+
+    <div class="input-group">
+      <label for="genre">Gênero</label>
+
+      <select id="genre">
+        <option value="">Todos</option>
+        <option value="Ação">Ação</option>
+        <option value="Drama">Drama</option>
+        <option value="Ficção Científica">Ficção Científica</option>
+        <option value="Terror">Terror</option>
+        <option value="Comédia">Comédia</option>
+        <option value="Romance">Romance</option>
+        <option value="Animação">Animação</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <label for="year">Ano Mínimo</label>
+
+      <input 
+        type="text" 
+        id="year" 
+        placeholder="Ex: 2015"
+      >
+    </div>
+
+    <button id="filterBtn">
+      Filtrar Filmes
+    </button>
+
+  </section>
+
+  <div id="error-message"></div>
+
+  <main class="movies-container" id="movies-container">
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,201 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#0f0f0f;
+  color:white;
+  min-height:100vh;
+  padding:30px;
+}
+
+/* HEADER */
+
+header{
+  text-align:center;
+  margin-bottom:40px;
+}
+
+header h1{
+  font-size:3rem;
+  color:#e50914;
+  margin-bottom:10px;
+}
+
+header p{
+  color:#b3b3b3;
+  font-size:1.1rem;
+}
+
+/* FILTROS */
+
+.filters{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:flex-end;
+  margin-bottom:30px;
+
+  background:#1a1a1a;
+  padding:25px;
+  border-radius:18px;
+}
+
+.input-group{
+  display:flex;
+  flex-direction:column;
+  min-width:220px;
+}
+
+.input-group label{
+  margin-bottom:8px;
+  color:#ccc;
+  font-weight:bold;
+}
+
+input,
+select{
+  padding:14px;
+  border:none;
+  border-radius:10px;
+  background:#262626;
+  color:white;
+  font-size:16px;
+  outline:none;
+  border:2px solid transparent;
+  transition:0.3s;
+}
+
+input:focus,
+select:focus{
+  border-color:#e50914;
+}
+
+button{
+  padding:14px 22px;
+  border:none;
+  border-radius:10px;
+  background:#e50914;
+  color:white;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#ff1f2d;
+  transform:scale(1.05);
+}
+
+/* ERRO */
+
+#error-message{
+  text-align:center;
+  margin-bottom:25px;
+  font-weight:bold;
+  color:#ff4d4d;
+  font-size:1rem;
+}
+
+/* GRID FILMES */
+
+.movies-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+  gap:25px;
+}
+
+/* CARD */
+
+.movie-card{
+  background:#1a1a1a;
+  border-radius:18px;
+  overflow:hidden;
+  transition:0.3s;
+  border:1px solid #2a2a2a;
+}
+
+.movie-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 0 25px rgba(229,9,20,0.4);
+}
+
+.movie-banner{
+  height:170px;
+  background:linear-gradient(135deg,#e50914,#770000);
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  font-size:60px;
+}
+
+.movie-content{
+  padding:20px;
+}
+
+.movie-content h2{
+  margin-bottom:10px;
+  color:#fff;
+}
+
+.movie-info{
+  margin-bottom:10px;
+  color:#b3b3b3;
+  font-size:14px;
+}
+
+.movie-description{
+  line-height:1.5;
+  color:#ddd;
+  margin-top:10px;
+}
+
+.genre-badge{
+  display:inline-block;
+  margin-top:12px;
+  background:#e50914;
+  padding:6px 12px;
+  border-radius:999px;
+  font-size:13px;
+  font-weight:bold;
+}
+
+.no-results{
+  text-align:center;
+  font-size:1.3rem;
+  color:#ccc;
+  margin-top:30px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+  body{
+    padding:20px;
+  }
+
+  header h1{
+    font-size:2.2rem;
+  }
+
+  .filters{
+    flex-direction:column;
+    align-items:stretch;
+  }
+
+  .input-group{
+    width:100%;
+  }
+
+  button{
+    width:100%;
+  }
+}
